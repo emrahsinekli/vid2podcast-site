@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Vid2Podcast</title>
+  <meta name="description" content="Vid2Podcast Privacy Policy. We don't store your data." />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .privacy { max-width: 760px; margin: 0 auto; padding: 140px 24px 80px; }
+    .privacy h1 { font-size: 42px; font-weight: 900; letter-spacing: -1.5px; margin-bottom: 8px; }
+    .privacy .date { color: var(--text3); font-size: 14px; margin-bottom: 48px; }
+    .privacy h2 { font-size: 22px; font-weight: 700; margin: 40px 0 12px; }
+    .privacy p, .privacy li { font-size: 15px; color: var(--text2); line-height: 1.8; margin-bottom: 12px; }
+    .privacy ul { padding-left: 20px; }
+    .privacy a { color: var(--purple-light); }
+  </style>
+</head>
+<body>
+
+<nav class="nav scrolled">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">
+      <span class="logo-icon">🎙️</span>
+      <span>Vid2Podcast</span>
+    </a>
+    <div class="nav-links">
+      <a href="/#features">Features</a>
+      <a href="/#pricing">Pricing</a>
+    </div>
+    <a href="https://chrome.google.com/webstore" class="btn btn-primary" target="_blank" rel="noopener">Add to Chrome</a>
+  </div>
+</nav>
+
+<div class="privacy">
+  <h1>Privacy Policy</h1>
+  <p class="date">Last updated: April 14, 2025</p>
+
+  <p>Vid2Podcast ("we", "us", "our") is a Chrome extension that converts YouTube video transcripts into audio and provides AI-powered summaries. We take your privacy seriously.</p>
+
+  <h2>What data we collect</h2>
+  <p>We collect the minimum data necessary to provide the service:</p>
+  <ul>
+    <li><strong>Email address</strong> — only when you sign in with Google to activate a Pro license. Used solely for license verification.</li>
+    <li><strong>License status</strong> — stored locally in your browser via <code>chrome.storage.local</code>. Not transmitted to our servers.</li>
+    <li><strong>TTS requests</strong> — text you request to be converted to speech is sent to our backend proxy, which forwards it to Google Cloud Text-to-Speech API. We do not log or store this text.</li>
+  </ul>
+
+  <h2>What data we do NOT collect</h2>
+  <ul>
+    <li>We do not store your transcripts.</li>
+    <li>We do not track which YouTube videos you watch.</li>
+    <li>We do not sell your data to third parties.</li>
+    <li>We do not use cookies or tracking pixels on this website.</li>
+    <li>We do not retain browsing history.</li>
+  </ul>
+
+  <h2>Third-party services</h2>
+  <p>Vid2Podcast uses the following third-party services:</p>
+  <ul>
+    <li><strong>Google Cloud Text-to-Speech API</strong> — to generate audio from text. Text is sent to Google's servers to produce audio. See <a href="https://cloud.google.com/terms/cloud-privacy-notice" target="_blank" rel="noopener">Google Cloud Privacy Notice</a>.</li>
+    <li><strong>Google Translate API</strong> — to translate transcripts. Text is sent to Google for translation.</li>
+    <li><strong>YouTube Data</strong> — transcripts are fetched directly from YouTube's caption API. We do not store them.</li>
+    <li><strong>Polar.sh</strong> — payment processing for Pro licenses. See <a href="https://polar.sh/legal/privacy" target="_blank" rel="noopener">Polar Privacy Policy</a>.</li>
+    <li><strong>Google Sign-In</strong> — for license verification only. We receive your email address.</li>
+  </ul>
+
+  <h2>Local storage</h2>
+  <p>The extension stores the following data locally in your browser using <code>chrome.storage.local</code>:</p>
+  <ul>
+    <li>Your plan status (free/pro)</li>
+    <li>Settings (language, voice, gender preferences)</li>
+    <li>Daily AI usage counters</li>
+    <li>Conversion history (stored only on your device)</li>
+  </ul>
+  <p>This data never leaves your browser unless explicitly exported by you.</p>
+
+  <h2>Chrome permissions</h2>
+  <p>Vid2Podcast requests the following Chrome permissions:</p>
+  <ul>
+    <li><strong>storage</strong> — to save your settings and history locally.</li>
+    <li><strong>tabs</strong> — to detect the current YouTube video URL.</li>
+    <li><strong>scripting</strong> — to inject the widget button into YouTube pages.</li>
+    <li><strong>sidePanel</strong> — to display the extension panel alongside YouTube.</li>
+    <li><strong>identity</strong> — to authenticate with Google for Pro license verification.</li>
+  </ul>
+
+  <h2>Data retention</h2>
+  <p>We do not retain any personal data on our servers beyond what is required for license verification (email address). TTS requests are not logged. You can delete all locally stored data by removing the extension.</p>
+
+  <h2>Children's privacy</h2>
+  <p>Vid2Podcast is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>We may update this policy from time to time. We will notify users of significant changes by updating the "Last updated" date above.</p>
+
+  <h2>Contact</h2>
+  <p>If you have any questions about this privacy policy, please contact us at <a href="mailto:privacy@vid2podcast.com">privacy@vid2podcast.com</a>.</p>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo"><span class="logo-icon">🎙️</span> Vid2Podcast</div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:support@vid2podcast.com">Support</a>
+      <a href="https://chrome.google.com/webstore" target="_blank" rel="noopener">Chrome Store</a>
+    </div>
+    <div class="footer-copy">© 2025 Vid2Podcast. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
